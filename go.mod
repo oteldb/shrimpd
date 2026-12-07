@@ -8,7 +8,7 @@ require (
 	github.com/dustin/go-humanize v1.1.0
 	github.com/go-faster/jx v1.2.0
 	github.com/go-faster/sdk v0.40.0
-	github.com/oteldb/storage v0.56.0
+	github.com/oteldb/storage v0.57.0
 	github.com/samber/slog-zap/v2 v2.7.0
 	github.com/stretchr/testify v1.12.1
 	github.com/testcontainers/testcontainers-go v0.45.0
