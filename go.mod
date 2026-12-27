@@ -7,7 +7,7 @@ require (
 	github.com/ClickHouse/ch-go v0.76.0
 	github.com/dustin/go-humanize v1.1.0
 	github.com/go-faster/jx v1.2.0
-	github.com/go-faster/sdk v0.40.0
+	github.com/go-faster/sdk v0.41.0
 	github.com/oteldb/storage v0.56.0
 	github.com/samber/slog-zap/v2 v2.7.0
 	github.com/stretchr/testify v1.12.1
@@ -19,7 +19,7 @@ require (
 )
 
 require (
-	github.com/KimMachineGun/automemlimit v0.7.5 // indirect
+	github.com/KimMachineGun/automemlimit v1.0.2 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/containerd/errdefs v1.0.0 // indirect
 	github.com/containerd/errdefs/pkg v0.3.0 // indirect
